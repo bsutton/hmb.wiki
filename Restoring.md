@@ -2,7 +2,7 @@ Restoring your database is currently a little tricky - we are looking to develop
 
 # restoring from an email backup
 ## From your desktop computer
-* Find the lastest email backup
+* Find the latest email backup
 * download the zip file
 * unzip the zip file
 * upload to .db file to google drive
