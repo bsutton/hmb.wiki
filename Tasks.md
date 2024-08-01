@@ -37,3 +37,15 @@ Checklists allow you to track:
 Items added to your checklist that are marked as 'needing to be purchased' are added
 to you global shopping list and will appear on the invoice (you can adjust these items at invoicing time).
 ![image](https://github.com/bsutton/handyman/assets/900408/27c312b3-d767-4c16-9f00-15573b5b51af)
+
+# Photos
+When doing a site inspection it is often beneficial to take photos.
+
+As you progress around the site, create a new Task for each discrete activity that needs to be undertaken.
+
+Save the Task.
+
+From the Task Edit page, you can now click the 'camera' button to take photo that will be attached to the Task.
+You can optionally add a comment to each photo.
+
+You can click the 'zoom' button on any photo to zoom into the photo and pan around.
