@@ -2,24 +2,46 @@
 
 HMB (hold my beer - I'm a handyman) is an app designed for a single handyman to run their business.
 
+HMB is free to use with community based support that can be obtained by raising an [issue](https://github.com/bsutton/hmb/issues) an or starting a [discussion](https://github.com/bsutton/hmb/discussions).
+
+HMB currently runs on android but is designed to also run on iOS (need someone to assist with the apple store release process).
+
 HMB supports the following:
 * customer database
 * supplier database
 * job management
 * timekeeping
 * shopping list
-* global shopping list
+* packing list
 * job invoicing
+* job photos
 
-## Features
+# Benefits
+### Feel more organised
+As soon as you start using HMB you are going to feel more organised with all your customer, supplier and job data in a single, simple to use app.  
+
+### reduced trips to the hardware store and back to base
+HMB reduces trips to the hardware store through its shopping list and return trips to base for that forgotten tool via its packing list.
+
+### bill every hour
+HMB makes it easy to track time so now its easy to bill every hour you work.
+
+### work anywhere
+HMB works even when you don't have an internet connection - so you always have all your information at hand even when on a remote site.
+
+### Less paperwork 
+With HMB's quotation and invoicing system you can send quotes and invoice customers whilst on the go (in development).
+
+# Features
 
 HMB supports the following features:
 * customer database including multiple contacts and sites.
 * supplier database
-* job management
+* job management (tasks and checklists)
 * attach photos to Jobs.
-* time keeping
-* globally shopping list built from job/task based checklists.
+* time tracking
+* global shopping list built from job/task based checklists.
+* global packing list
 * basic job invoicing (partially working)
 * quoting (partially working)
 * click to dial 
@@ -27,38 +49,54 @@ HMB supports the following features:
 * click to text (coming)
 
 # Overview
+HMB is designed to help a single person handyman business run their operations, get organised and bill customers sooner.
 
+HMB is designed around the workflow of a typical handyman:
+* received a request for a quote
+* perform a site visit recording notes and taking photos
+* prepare a quote
+* shop for materials
+* pack tools
+* recording time on site
+* invoice a customer for time and materials used or based on a fixed price.
+
+Each of these steps are optional with HMB letting you use it as suits your requirements.
+
+# the heart of HMB
 HMB is based around Jobs. 
 A Job represents work for a customer at a specific site.
 
 Within a Job you create the set of Tasks that make up the parts of a Job.
 Time tracking and costings are done against a task.
 
-Each Task can have a checklist associated with it. Items in the checklist that
-are marked as 'need to be purchased' will be added to the global shopping list
+Each Task can have:
+* Notes about the task
+* Status of the task
+* Estimates based on time or cost
+* Time tracking entries - used to generate invoices when using the 'Time and Materials' billing method.
+* Take and annotate photos
+
+Items in the checklist that are marked as 'need to be purchased' will be added to the [shopping list](https://github.com/bsutton/hmb/wiki/Shopping-List)
 and will appear on the Job invoice.
 
-The global shopping list is a list of all items that need to be purchased.
+Items in the checklist that are marked as 'to be packed' will be added to the [packing list](https://github.com/bsutton/hmb/wiki/Packing-List).
+
+# Quoting
+When creating tasks you can select the billing method (fixed price or time and materials) and enter an estimate for the task.
+You an add checklist items which if marked as 'to be purchased' appear in the quote.
+
+Once you have created all of the task along with their estimates you can create an email a quote from the Job Card.
 
 ## invoicing
+Provides a the ability to generate invoices for Jobs.
+
+You still need an accounting package to run your business. You would generally transfer the details from an HMB invoice into your accounting package.
+
 You can either progressively invoice for work done or wait until the task/job is complete.
 
-Invoicing is very basic and you still need an external accounting package.
+Currently HMB supports Xero (in development) and is able to upload an invoice directly into Xero.
 
-Currently HMB supports Xero and is able to upload an invoice directly into Xero (WIP).
-
-# Getting started
-When you first launch HMB the 'Setup Wizard' will automatically launch.
-
-If you are uncertain about any field just leave it blank for now but fill in as much business information as you can.
-
-You can re-run the Setup Wizard at any time from the System | Setup Wizard menu, or you can edit individual elements by accessing the various pages under the System menu such as 'Business', 'Billing' etc.
-
-## Jobs
-HMB is Job centric and creating your first Job is the the right place to start.
-
-Note: it's important to read up on the section about backups.
-
+With the HMB/Xero integration you will be able to invoice the customer as you leave the work site.
 
 ## limitations
 HMB can only run on a single device - for most people this will mean your phone.
