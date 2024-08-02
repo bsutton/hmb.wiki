@@ -37,6 +37,7 @@ Checklist of core items that need to be tested before each release:
 * Create Checklist item
 * Create Time Entry
 * Stop stop task timer
+* Attach a photo
 
 
 
