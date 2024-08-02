@@ -26,6 +26,19 @@ To build HMB:
 
 You should now be ready to make changes to HMB.
 
+## Pre-release testing
+
+Checklist of core items that need to be tested before each release:
+* Create Job
+* Create Customer
+* Create Contact
+* Create Site
+* Create Task
+* Create Checklist item
+* Create Time Entry
+* Stop stop task timer
+
+
 
 ## Tools
 The project has a 'hmb/tool' directory you will find a number of scripts designed to help build the project.
