@@ -16,6 +16,9 @@ HMB supports the following:
 * job invoicing
 * job photos
 
+Planned:
+Quotation module
+
 # Benefits
 ### Feel more organised
 As soon as you start using HMB you are going to feel more organised with all your customer, supplier and job data in a single, simple to use app.  
