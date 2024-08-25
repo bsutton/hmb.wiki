@@ -38,6 +38,14 @@ Items added to your checklist that are marked as 'needing to be purchased' are a
 to you global shopping list and will appear on the invoice (you can adjust these items at invoicing time).
 ![image](https://github.com/bsutton/handyman/assets/900408/27c312b3-d767-4c16-9f00-15573b5b51af)
 
+# Dimensions
+When entering an Item, if you select one of the 'Material' Item Types you can enter the dimensions of the item.
+Select the 'Measurement Type' - length|area|volume and the Units, then enter the measurement for each of the dimensions.
+
+HMB will calculate the Area of Volume of the material based on the entered dimensions.
+
+By default HMB uses the Metric system but you can change to Imperial by navigating to System | Business and selecting 'Imperial' from the 'Unit System' drop list.
+
 # Photos
 When doing a site inspection it is often beneficial to take photos.
 
