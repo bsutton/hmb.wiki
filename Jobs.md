@@ -54,3 +54,5 @@ The System screen allows you to enter a default Hourly Rate and a default Callou
 When creating a Customer you can set an alternate Hourly Rate or Call out fee which will then be used for Jobs and Tasks associated with that Customer.
 When creating a Job you can enter a specific rate for that Job, otherwise it will default to the customer rate or if none, the system rate.
 
+
+Read up on [Tasks](https://github.com/bsutton/hmb/wiki/Tasks)
