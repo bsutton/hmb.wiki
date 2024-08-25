@@ -32,13 +32,13 @@ Read the section on Tasks for more details.
 Once you have a Task you can add a checklist to track items that you need
 to take or purchase to complete the task.
 
-Items in you checklist that are marked as need to be purchased can be
-seen in the global shopping list - so next time you go to the hardware store
-you can access a single shopping list, mark items as purchased and track how much 
+Items in you checklist that are marked as 'buy' can be
+seen in the shopping list - so next time you go to the hardware store
+you can access a single shopping list, mark items as complted and track how much 
 you paid for each item.
 
 ## Creating a Job
-You create a Job by clicking the '+' icon on the Job list screen.
+You create a Job by clicking the '+' icon on the Job list screen (top right corner).
 
 Enter a Job name and select a customer from the drop list. If it's a new customer then click the '+'
 icon next to the Customer drop list to add a new customer. Whilst adding the customer you should add a contact and site.
