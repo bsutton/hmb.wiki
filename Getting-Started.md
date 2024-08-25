@@ -1,6 +1,6 @@
 # Getting started
 
-HMB is currently in a closed beta, if you would like to be added to the beta email bsutton [at] onepub.dev with the email address you use to access the google play.
+HMB is currently in a closed beta, if you would like to be added to the beta email bsutton [at] onepub.dev with the email address you use to access google play.
 
 Note: currently HMB is only available on Android. HMB is built to work on iOS but as yet we don't have a release process for iOS.
 
