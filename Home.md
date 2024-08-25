@@ -49,7 +49,8 @@ HMB supports the following features:
 * quoting (partially working)
 * click to dial 
 * click to email
-* click to text (coming)
+* click to text 
+* click to navigate
 
 # Overview
 HMB is designed to help a single person handyman business run their operations, get organised and bill customers sooner.
