@@ -14,6 +14,6 @@ If you are uncertain about any field just leave it blank for now but fill in as 
 You can re-run the Setup Wizard at any time from the System | Setup Wizard menu, or you can edit individual elements by accessing the various pages under the System menu such as 'Business', 'Billing' etc.
 
 ## Jobs
-HMB is Job centric and creating your first Job is the the right place to start.
+HMB is Job centric and creating your first [Job](https://github.com/bsutton/hmb/wiki/Jobs) is the the right place to start.
 
 Note: it's important to read up on the section about [Backups](https://github.com/bsutton/hmb/wiki/Backups).
