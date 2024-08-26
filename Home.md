@@ -87,13 +87,6 @@ and will appear on the Job quote/invoice.
 Items in the checklist that are marked as 'Tools - own' will be added to the [packing list](https://github.com/bsutton/hmb/wiki/Packing-List).
 
 
-## invoicing
-Provides a the ability to generate invoices for Jobs.
-
-You still need an accounting package to run your business. You would generally transfer the details from an HMB invoice into your accounting package.
-
-You can either progressively invoice for work done or wait until the task/job is complete.
-
 
 ## limitations
 HMB can only run on a single device - for most people this will mean your phone but you can also use a tablet (android only at this point).
