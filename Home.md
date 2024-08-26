@@ -95,7 +95,9 @@ or damage your phone you have just lost all your customer and job data and there
 
 So - you need to **backup** HMB on a regular basis - it's easy and only takes a moment - see the section below on [backups](https://github.com/bsutton/hmb/wiki/Backups).
 
+# What Next
 
+To get the most out of HMB read the [Getting Started](https://github.com/bsutton/hmb/wiki/020.-Getting-Started) guide.
 
 
 
