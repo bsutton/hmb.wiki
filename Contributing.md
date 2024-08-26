@@ -14,6 +14,32 @@ I do most of my development Linux but move to Windows when traveling.
 
 ## Database
 HBM use the sql3lite database with everything stored locally, the upside is that HMB will work even when you aren't connected.
+Each time the app is launched it will check if the database needs to be upgraded and automatically upgrade the databse.
+
+The upgrade scripts are shipped as assets in the assets/sql/upgrade_scripts
+
+In development to upgrade the database create a .sql file with the name 'vNN.sql'
+
+Where NN is the new version number. The version number must be an integer and should be one higher than the previous version file in the directory.
+
+Once you have added a new version file you must register it by running the script:
+
+tool/build.dart --assets
+
+In development to upgrade the database create a .sql file with the name 'vNN.sql'
+
+Where NN is the new version number. The version number must be an integer and should be one higher than the previous version file in the directory.
+
+Once you have added a new version file you must register it by running the script:
+
+tool/build.dart --assets
+
+This script updates the asset/sql/upgrade_list.json file which is used at run time to identify the set of upgrade assets.
+
+During development we try to keep the number of updates grouped into a single version. This is not a hard rule. Essentially during a chunk of dev just agregate db updates into a single vNN.sql file until you are ready to push code. This may required you to keep deleting your database (the start up code reports its location). You can just do a 'rm ' and the app will recreate the db.
+
+If another developer is actively working on the db version upgrades will need to be co-ordinated and this may require more frequent version number releases.
+
 
 # Building HMB
 
@@ -78,6 +104,13 @@ To build an install the apk to your Android phone run:
 
 `hbm/tool/build.dart`
 
+# Project Icons
+We use the dependency flutter_launcher_icons to generate the various icon sizes. To regenerate the icons run the following command:
+
+flutter pub get
+flutter pub run flutter_launcher_icons:main
+
+
 ## Linux
 Provided you ran the `hmb/tool/linux_setup.dart` script when setting you development environment there should be nothing left to do.
 
@@ -134,6 +167,41 @@ If you are using vs-code here is a sample `.vscode/launch.json` script.
 
 
 
+# Web target
+When running handyman in a browser, sqlite needs to have web support added to the package:
+
+Instructions are here: https://github.com/tekartik/sqflite/tree/master/packages_web/sqflite_common_ffi_web#setup-binaries
+
+As a convenience I've included the files it injects (the wasm binary) in the repo.
+
+If we upgrade sqlflite we need to upgrade the injected files as per the above link.
+
+Note: currenlty we are not backing up the db before doing schema upgrades as we don't know how to do this on the web.
+
+If you want to use the Xero integration, when in debugg you need to launch the app with the args: --web-port 22433
+
+see xero_auth.dart for details.
+
+# Xero
+HMB supports xero for invoicing. This means that you can track your time in HMB (via creating time entries against a task) and then have HMB automatically generate an invoice in xero.
+
+For this to work you need to:
+
+Have an Xero account (the base one will do).
+
+Log into the xero developer portal at: https://developer.xero.com/app/manage/
+
+Within the developer portal: Add an App Configure a connection for the app; storing the client id and client secret into the system table - not currently not encrypted!
+
+Add the following redirect URLs to the xero configuration:
+
+For development:
+
+http://localhost:12335/
+
+For an android device:
+
+https://hmb.ivanhoehandyman.com.au/xero/callback
 
 
 
